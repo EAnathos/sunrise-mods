@@ -1,0 +1,20 @@
+version = "0.1.5"
+kind = "native-mod"
+tag = "v0.1.5"
+published = "2026-11-29T10:50:23Z"
+sunrise = "dev-2026-11-26-ba1f24e"
+workflow = "sunrise-org/sunrise-mods/.github/workflows/release.yml@refs/tags/release-v1"
+repository = 1472779719
+dependencies = []
+
+[file]
+url = "https://github.com/Joeypc6/GuideME-Sunrise/releases/download/v0.1.5/guideme-0.1.5.smod"
+size = 867834
+sha256 = "151f66a62c84db781996e884a12a726f63719b3c2e2cbcf7116398ffc91d88a0"
+attestation = "https://github.com/Joeypc6/GuideME-Sunrise/releases/download/v0.1.5/guideme-0.1.5.smod.sigstore.json"
+
+[page]
+url = "https://github.com/Joeypc6/GuideME-Sunrise/releases/download/v0.1.5/guideme-0.1.5.page.tar"
+size = 301056
+sha256 = "c188720e68e6f5d3b0563fb3322cd01f2bfe19c47d97b2af289e0a11e20fe1d6"
+attestation = "https://github.com/Joeypc6/GuideME-Sunrise/releases/download/v0.1.5/guideme-0.1.5.page.tar.sigstore.json"
