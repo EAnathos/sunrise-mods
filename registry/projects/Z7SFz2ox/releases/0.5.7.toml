@@ -1,0 +1,24 @@
+version = "0.5.7"
+kind = "native-mod"
+tag = "v0.5.7"
+published = "2026-11-29T07:39:52Z"
+sunrise = "dev-2026-11-26-ba1f24e"
+workflow = "sunrise-org/sunrise-mods/.github/workflows/release.yml@refs/tags/release-v1"
+repository = 1460980278
+
+[file]
+url = "https://github.com/Joeypc6/JEI-Sunrise/releases/download/v0.5.7/jei-0.5.7.smod"
+size = 3099235
+sha256 = "373cf0946161fcf878d92fd59c6e8c3bdebaebd11fbaf03b57305a106390239c"
+attestation = "https://github.com/Joeypc6/JEI-Sunrise/releases/download/v0.5.7/jei-0.5.7.smod.sigstore.json"
+
+[page]
+url = "https://github.com/Joeypc6/JEI-Sunrise/releases/download/v0.5.7/jei-0.5.7.page.tar"
+size = 2125824
+sha256 = "c66acabb043f9326dbbbdce9aabee013ef380771d0e2c00108389986dbc3460e"
+attestation = "https://github.com/Joeypc6/JEI-Sunrise/releases/download/v0.5.7/jei-0.5.7.page.tar.sigstore.json"
+
+[[dependencies]]
+mod = "guideme"
+version = "^0.1"
+required = false
