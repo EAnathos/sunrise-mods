@@ -1,0 +1,20 @@
+version = "0.13.2"
+kind = "native-mod"
+tag = "owo/v0.13.2"
+published = "2026-11-29T09:42:07Z"
+sunrise = "dev-2026-11-26-ba1f24e"
+workflow = "sunrise-org/sunrise-mods/.github/workflows/release.yml@refs/tags/release-v1"
+repository = 1476425251
+dependencies = []
+
+[file]
+url = "https://github.com/Xmilon/sunrise-libs/releases/download/owo/v0.13.2/owo-0.13.2.smod"
+size = 54052
+sha256 = "c1a0bfb1a082246692505218e11a9d50c72b990417c5000252d40378b35204f3"
+attestation = "https://github.com/Xmilon/sunrise-libs/releases/download/owo/v0.13.2/owo-0.13.2.smod.sigstore.json"
+
+[page]
+url = "https://github.com/Xmilon/sunrise-libs/releases/download/owo/v0.13.2/owo-0.13.2.page.tar"
+size = 1031680
+sha256 = "e57af418feb31dbf6c57d3840b4ade4066a2d8ea4ec8983ba652b172d815f483"
+attestation = "https://github.com/Xmilon/sunrise-libs/releases/download/owo/v0.13.2/owo-0.13.2.page.tar.sigstore.json"
