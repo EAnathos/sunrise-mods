@@ -1,0 +1,9 @@
+id = "b2WUqSVf"
+slug = "owo"
+mod = "owo"
+kind = "native-mod"
+owners = ["Xmilon"]
+repository = 1476425251
+path = "owo"
+workflow = "sunrise-org/sunrise-mods/.github/workflows/release.yml"
+registered = "2026-11-29"

@@ -1,0 +1,19 @@
+name = "oωo"
+summary = "owo-ui layouts, components, XML models, screens and HUD for mods"
+description = "oωo is a UI library for mod authors. It gives mods a layout tree of flow, grid, stack and scroll containers, with labels, buttons, sliders, text boxes and dropdowns, XML UI models with templates, their own screens, overlays on existing screens, and HUD components. It draws nothing until another mod uses it."
+authors = [
+    "glisco",
+    "Wisp Forest",
+    "Xmilon",
+]
+license = "MIT"
+icon = "icon.png"
+categories = ["library"]
+
+[[screenshots]]
+path = "screen.png"
+caption = "A mod screen built with owo-ui, over the game"
+
+[[screenshots]]
+path = "hud.png"
+caption = "An owo-ui HUD component"
