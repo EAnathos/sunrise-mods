@@ -1,0 +1,9 @@
+id = "EsUvaMlV"
+slug = "modernmarkings"
+mod = "modernmarkings"
+kind = "native-mod"
+owners = ["Joeypc6"]
+repository = 1476404367
+path = "."
+workflow = "sunrise-org/sunrise-mods/.github/workflows/release.yml"
+registered = "2026-11-29"

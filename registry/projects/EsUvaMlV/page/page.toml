@@ -1,0 +1,48 @@
+name = "Modern Markings"
+summary = "Floor and wall markings: lines, arrows, hazard stripes, warning signs, letters, numbers and voltage signs."
+description = """
+Flat decorative markings for floors and walls, to lay out factories, roads and bases: 87 floor markings and 83 wall markings.
+
+A port of [Modern Markings](https://github.com/GTNewHorizons/ModernMarkings), as played in GregTech: New Horizons, to [Sunrise](https://playsunrise.net) (Minecraft Java 26.3). One native mod on Sunrise's mod API: the code is a rewrite of GTNH's 1.7.10 version 0.4.0, and the textures, block list, names and recipes are the original's. GPL-3.0; see `LICENSE` and `NOTICE`.
+
+What it adds:
+
+- Floor lines, lanes, sidelines, squares, crossings, T crossings, turns and ends in white, yellow, green, blue, red and orange; arrows, hazard and stripe lines, no entry, no step, exit, danger and a red cross; the letters A to Z.
+- Wall signs: exit, first aid, fire extinguisher, unit, warning, arrows, hazard stripes and diamond, eleven hazard symbols (chemical, electric, fire, fluid, frost, gears, laser, magic, mob, pinch, radiation), production and storage; every GregTech voltage tier from LV to MAX plus EU, FE, RF and PERT; letters, digits and punctuation.
+- Floor markings turn to face the way you look as you place them; wall markings go on the side of a block. Both are thin, have no collision, break instantly and drop when their support goes.
+- One paper on an oak plank makes 64 floor markings (paper beside the plank: 64 wall markings); the stonecutter turns any marking into any other of its kind. Markings burn as furnace fuel for 4 ticks.
+- Optional: with the `guideme` library, W over a marking opens its guide page.
+
+Differences from the original:
+
+- GTNH changes markings into each other with Chisel, which Sunrise doesn't have; the stonecutter does it here.
+- Items show the marking's texture as a flat icon rather than a tilted tile.
+- Wall markings check the wall they are placed on (the original checked the block the player looked toward, and a marking placed by clicking a floor could pop off at once).
+"""
+authors = [
+    "Sunrise port: Joeypc6",
+    "jurrejelle",
+    "AminoGlycoSide148",
+    "GTNewHorizons",
+]
+license = "GPL-3.0-only"
+homepage = "https://github.com/Joeypc6/ModernMarkings-Sunrise"
+issues = "https://github.com/Joeypc6/ModernMarkings-Sunrise/issues"
+icon = "icon.png"
+categories = ["decoration"]
+
+[[screenshots]]
+path = "1-signs.jpg"
+caption = "Wall signs: hazard symbols, voltage tiers, first aid, fire extinguisher, exit, arrows, numbers and letters."
+
+[[screenshots]]
+path = "2-floor.jpg"
+caption = "Floor markings: a yellow lane with a T crossing and arrows, white lanes, hazard lines, signs and letters."
+
+[[screenshots]]
+path = "3-guide.jpg"
+caption = "The W guide (with GuideME): a page for every group of markings."
+
+[[screenshots]]
+path = "4-stonecutter.jpg"
+caption = "The stonecutter turns any floor marking into any other floor marking, and the same for wall markings."
