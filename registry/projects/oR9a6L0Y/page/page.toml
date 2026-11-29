@@ -1,0 +1,49 @@
+name = "Apothic Spawners"
+summary = "Silk Touch spawners and change them with items: delay, count, range, no AI, ignore light and more."
+description = """
+**Early Access:** everything works except two gaps that wait on Sunrise APIs: Ignore Light only lifts the light rule for animals on their ground block (sunrise#7203), and a spawner set to the Ender Dragon with `/data` spawns nothing (sunrise#6599).
+
+Pick up spawners with Silk Touch and change how they work by using items on them.
+
+A port of [Apothic Spawners](https://github.com/Shadows-of-Fire/Apothic-Spawners) by Shadows_of_Fire to [Sunrise](https://playsunrise.net) (Minecraft Java 26.3), under the original's licence (MIT, in `LICENSE`). One native mod on Sunrise's mod API; the code is a rewrite that follows the original 2.0.1 release, and its recipes, advancements and language files are the original's.
+
+What it does:
+
+- Mine a spawner with Silk Touch to take it with you: it keeps its mob and every stat. The pickaxe takes extra wear, as in the original.
+- Use items on a spawner to change it: sugar and clocks for the delays, fermented spider eyes for the spawn count, pistons for the spawn range, a Nether Star to ignore players, a comparator for redstone control, and more. Each has an inverse in the off hand, and every stat has its limits.
+- Spawner-only stats: No AI, Silent, Youthful, Burning, Initial Health, Ignore Light, Ignore Conditions and Echoing.
+- The Capturing enchantment makes mobs drop their spawn egg; Echoing spawners roll their mobs' loot and experience again.
+- A spawner caught in an explosion turns unstable and bursts a few seconds later.
+- Fifteen advancements, the spawner item's stats in its tooltip, and banned mobs (the Warden) refused.
+- Optional: JEI shows every modifier, Jade shows a spawner's stats (hold Ctrl), and with the `guideme` library W over a spawner opens its guide.
+- The server checks every use; a client never decides a stat.
+
+Differences from the original:
+
+- No AI mobs whose AI is a brain (piglins, villagers, axolotls...) stay where they are instead of being moved by water and knockback.
+- Ignore Light alone only lifts the light rule where light alone failed the spawn.
+"""
+authors = [
+    "Sunrise port: Joeypc6",
+    "Shadows_of_Fire",
+]
+license = "MIT"
+homepage = "https://github.com/Joeypc6/ApothicSpawners-Sunrise"
+issues = "https://github.com/Joeypc6/ApothicSpawners-Sunrise/issues"
+icon = "icon.png"
+categories = [
+    "mobs",
+    "utility",
+]
+
+[[screenshots]]
+path = "1-tooltip.jpg"
+caption = "A picked-up spawner keeps its mob and stats: hold Shift to read them."
+
+[[screenshots]]
+path = "2-jade.jpg"
+caption = "Jade shows a spawner's stats (hold Ctrl)."
+
+[[screenshots]]
+path = "3-guide.jpg"
+caption = "The guide: press W over a spawner."
