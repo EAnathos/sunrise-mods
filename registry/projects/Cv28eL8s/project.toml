@@ -1,0 +1,9 @@
+id = "Cv28eL8s"
+slug = "curios"
+mod = "curios"
+kind = "native-mod"
+owners = ["Xmilon"]
+repository = 1476425251
+path = "curios"
+workflow = "sunrise-org/sunrise-mods/.github/workflows/release.yml"
+registered = "2026-11-29"
