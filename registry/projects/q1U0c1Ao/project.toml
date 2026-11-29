@@ -1,0 +1,9 @@
+id = "q1U0c1Ao"
+slug = "playeranimator"
+mod = "playeranimator"
+kind = "native-mod"
+owners = ["Xmilon"]
+repository = 1476425251
+path = "playeranimator"
+workflow = "sunrise-org/sunrise-mods/.github/workflows/release.yml"
+registered = "2026-11-29"
