@@ -1,0 +1,20 @@
+version = "0.1.1"
+kind = "native-mod"
+tag = "playeranimator/v0.1.1"
+published = "2026-11-29T09:42:22Z"
+sunrise = "dev-2026-11-26-ba1f24e"
+workflow = "sunrise-org/sunrise-mods/.github/workflows/release.yml@refs/tags/release-v1"
+repository = 1476425251
+dependencies = []
+
+[file]
+url = "https://github.com/Xmilon/sunrise-libs/releases/download/playeranimator/v0.1.1/playeranimator-0.1.1.smod"
+size = 50398
+sha256 = "114efafd573388948a187be1a99b621b6e7f79f8514f7f6fca1e2ce3800d0d30"
+attestation = "https://github.com/Xmilon/sunrise-libs/releases/download/playeranimator/v0.1.1/playeranimator-0.1.1.smod.sigstore.json"
+
+[page]
+url = "https://github.com/Xmilon/sunrise-libs/releases/download/playeranimator/v0.1.1/playeranimator-0.1.1.page.tar"
+size = 1114624
+sha256 = "7ea293fbcaa69d7b0b2246e13b7b7788813d9de7162b09f561eb509f28dd585d"
+attestation = "https://github.com/Xmilon/sunrise-libs/releases/download/playeranimator/v0.1.1/playeranimator-0.1.1.page.tar.sigstore.json"
