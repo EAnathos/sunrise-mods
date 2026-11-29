@@ -1,0 +1,35 @@
+name = "Curios API"
+summary = "Data-driven accessory slots (ring, necklace, belt, charm and more) in a panel beside the inventory."
+description = """
+A library of accessory slots for other mods' items: head, necklace, back, body, bracelet, hands, ring, belt, charm and feet, and the curio slot that takes any of them. Data packs choose which slots a player has and which items fit (item tags #curios:<slot>).
+
+- Click the Curios button by the player in your inventory (or press G) to show the slot panel to the left of the inventory. Click or shift-click items in and out; the small toggle on a slot hides its item on your player.
+- Right-click an accessory to wear it in the first empty slot that takes it.
+- Item tooltips name the slots an item fits.
+- Worn items are saved with you and synced to other players; on death they drop, stay or vanish by each slot's drop rule, keepInventory and the curses.
+
+A port of Curios API by C4, under the LGPL-3.0-or-later.
+"""
+authors = [
+    "C4",
+    "Xmilon",
+]
+license = "LGPL-3.0-or-later"
+homepage = "https://github.com/TheIllusiveC4/Curios"
+icon = "icon.png"
+categories = [
+    "equipment",
+    "library",
+]
+
+[[screenshots]]
+path = "inventory.png"
+caption = "The Curios button beside the player in the inventory"
+
+[[screenshots]]
+path = "slot-panel.png"
+caption = "The slot panel to the left of the inventory"
+
+[[screenshots]]
+path = "render-toggle.png"
+caption = "A slot's toggle hides its item on the player"

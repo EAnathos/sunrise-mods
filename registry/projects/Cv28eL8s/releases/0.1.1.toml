@@ -1,0 +1,20 @@
+version = "0.1.1"
+kind = "native-mod"
+tag = "curios/v0.1.1"
+published = "2026-11-29T09:42:11Z"
+sunrise = "dev-2026-11-26-ba1f24e"
+workflow = "sunrise-org/sunrise-mods/.github/workflows/release.yml@refs/tags/release-v1"
+repository = 1476425251
+dependencies = []
+
+[file]
+url = "https://github.com/Xmilon/sunrise-libs/releases/download/curios/v0.1.1/curios-0.1.1.smod"
+size = 105753
+sha256 = "9d82f85e5f9b03e71281507da4126ec23abfaf48b5523193ab82a180dc95b7e8"
+attestation = "https://github.com/Xmilon/sunrise-libs/releases/download/curios/v0.1.1/curios-0.1.1.smod.sigstore.json"
+
+[page]
+url = "https://github.com/Xmilon/sunrise-libs/releases/download/curios/v0.1.1/curios-0.1.1.page.tar"
+size = 771584
+sha256 = "db97a3bb13bf6557f40ef7ccfa56562b23474fd6a3ad837453c609d0a81b879b"
+attestation = "https://github.com/Xmilon/sunrise-libs/releases/download/curios/v0.1.1/curios-0.1.1.page.tar.sigstore.json"
