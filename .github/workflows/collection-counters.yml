@@ -1,0 +1,58 @@
+name: collection counters
+
+# One tiny file per collection in the `collection-installs` release. The launcher downloads a
+# collection's file once when a player installs the collection, so its download count is the
+# collection's installs; installing its members one by one counts only towards those members.
+# downloads.py reads the counts at publish time.
+
+on:
+  push:
+    branches: [main]
+    paths: ['registry/collections/**']
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: collection-counters
+  cancel-in-progress: false
+
+jobs:
+  counters:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write # the collection-installs release and its assets, nothing else
+    env:
+      GH_TOKEN: ${{ github.token }}
+      TAG: collection-installs
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+          sparse-checkout: registry/collections
+      - name: Make the release once
+        run: |
+          set -euo pipefail
+          if ! gh release view "$TAG" --repo "$GITHUB_REPOSITORY" > /dev/null 2>&1; then
+            printf '%s\n' 'Install counters for Sunrise mod collections: the launcher downloads a' \
+              "collection's file once per install. Not a release of anything." > "$RUNNER_TEMP/notes.md"
+            gh release create "$TAG" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" \
+              --prerelease --latest=false --title 'Collection install counters' \
+              --notes-file "$RUNNER_TEMP/notes.md"
+          fi
+      - name: Upload a counter for each collection that has none
+        run: |
+          set -euo pipefail
+          have=$(gh release view "$TAG" --repo "$GITHUB_REPOSITORY" --json assets --jq '.assets[].name')
+          mkdir -p "$RUNNER_TEMP/counters"
+          for dir in registry/collections/*/; do
+            id=$(basename "$dir")
+            # Collection IDs are eight letters and digits; anything else is not a collection.
+            [[ "$id" =~ ^[0-9A-Za-z]{8}$ ]] || continue
+            grep -qxF -- "$id" <<< "$have" && continue
+            printf 'Sunrise collection %s\n' "$id" > "$RUNNER_TEMP/counters/$id"
+            gh release upload "$TAG" "$RUNNER_TEMP/counters/$id" --repo "$GITHUB_REPOSITORY"
+            echo "Added the counter for $id" >> "$GITHUB_STEP_SUMMARY"
+          done

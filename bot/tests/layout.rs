@@ -1346,6 +1346,81 @@ fn collection_is_published_with_its_publisher_icon_and_listed_members() {
     );
 }
 
+/// Counts from downloads.py go onto the projects and collections they name; an id it leaves out,
+/// and a counter that isn't this collection's `collection-installs` asset, get none.
+#[test]
+fn download_counts_are_written_where_they_are_known() {
+    let temp = collection_checkout();
+    fs::write(
+        temp.path().join("downloads.json"),
+        r#"{"projects": {"Ab3dE9xQ": 1234},
+            "collections": {"Cc77aaQ1": {"installs": 7,
+                "counter": "https://github.com/sunrise-org/sunrise-mods/releases/download/collection-installs/Cc77aaQ1"}}}"#,
+    )
+    .unwrap();
+    let args = [
+        "index",
+        ".",
+        "--serial",
+        "41",
+        "--out",
+        "output",
+        "--generated-fit",
+        "--downloads",
+        "downloads.json",
+    ];
+    let result = run(&args, temp.path());
+    assert!(
+        result.status.success(),
+        "{}",
+        String::from_utf8_lossy(&result.stderr)
+    );
+    let value: Value =
+        serde_json::from_slice(&fs::read(temp.path().join("output/index.json")).unwrap()).unwrap();
+    let projects = value["projects"].as_array().unwrap();
+    let count = |id: &str| {
+        projects
+            .iter()
+            .find(|p| p["id"] == id)
+            .unwrap()
+            .get("downloads")
+            .cloned()
+    };
+    assert_eq!(count("Ab3dE9xQ"), Some(serde_json::json!(1234)));
+    assert_eq!(count("Zz91kLmN"), None);
+    assert_eq!(value["collections"][0]["downloads"], 7);
+    assert_eq!(
+        value["collections"][0]["counter"],
+        "https://github.com/sunrise-org/sunrise-mods/releases/download/collection-installs/Cc77aaQ1"
+    );
+
+    // Another collection's counter, or another address, is not this collection's.
+    for counter in [
+        "https://github.com/sunrise-org/sunrise-mods/releases/download/collection-installs/Other000",
+        "https://example.org/sunrise-org/sunrise-mods/releases/download/collection-installs/Cc77aaQ1",
+    ] {
+        fs::remove_dir_all(temp.path().join("output")).unwrap();
+        fs::write(
+            temp.path().join("downloads.json"),
+            format!(
+                r#"{{"collections": {{"Cc77aaQ1": {{"installs": 7, "counter": "{counter}"}}}}}}"#
+            ),
+        )
+        .unwrap();
+        assert!(run(&args, temp.path()).status.success());
+        let value: Value =
+            serde_json::from_slice(&fs::read(temp.path().join("output/index.json")).unwrap())
+                .unwrap();
+        assert!(value["collections"][0].get("downloads").is_none());
+        assert!(value["collections"][0].get("counter").is_none());
+    }
+
+    // A counts file that can't be read leaves the counts out, never the publish.
+    fs::remove_dir_all(temp.path().join("output")).unwrap();
+    fs::write(temp.path().join("downloads.json"), "not json").unwrap();
+    assert!(run(&args, temp.path()).status.success());
+}
+
 #[test]
 fn collection_waits_for_two_released_members() {
     let temp = collection_checkout();

@@ -309,6 +309,22 @@ lists only projects present in `projects`, in file order; a collection appears o
 members are listed and one of those is selected by default. Takedowns and fit are not repeated:
 a reader applies `revoked` and each member's `fits` as it does for a project on its own. The launcher does not fetch the bundle to show the page or install the mod.
 
+### Download counts
+
+A project may carry `downloads`: the sum of GitHub's `download_count` for the `.smod` asset of each
+of its release rows. A collection may carry `downloads`, the number of times the collection itself
+was installed, and `counter`, the address a reader downloads once when a player installs the
+collection (`https://github.com/<registry>/releases/download/collection-installs/<collection>`).
+Installing a member on its own counts only towards that member, never the collection. The
+`collection counters` workflow uploads one small counter file per collection to the
+`collection-installs` pre-release of this repository.
+
+`downloads.py` reads both from GitHub at each publish, listing every author repository's releases
+once, and the index generator copies them in (`index --downloads`). Neither is signed fact about a
+release, only a count: a project or collection GitHub could not be asked about leaves the fields
+out for that publish, and a publish never fails over a count. The registry's own downloads (the
+watcher's check and the judging job's) are counted too.
+
 ### Reader rules
 
 1. Fetch `v2/index.signed` and nothing else for the catalogue. Its first four lines, each ending in
@@ -322,16 +338,19 @@ a reader applies `revoked` and each member's `fits` as it does for a project on 
    raises `schema` and uses a new address.
 3. Refuse a serial lower than the last accepted serial. Do not use `generated` for rollback checks.
 4. Apply project and digest takedowns even if the listing or release is still present.
-5. Use the release's exact fit list for the selected build. Do not infer compatibility from a version
+5. Treat `downloads` as informational and absent as unknown, never zero. Download a collection's
+   `counter` only when the player installs that collection, and only when it is that collection's
+   `collection-installs` asset on github.com.
+6. Use the release's exact fit list for the selected build. Do not infer compatibility from a version
    number or from the `sunrise` field alone.
-6. Treat `id` as the project identity, `slug` as the page address, and `mod` as a slot. No array order
+7. Treat `id` as the project identity, `slug` as the page address, and `mod` as a slot. No array order
    chooses a provider. Enable at most one provider per slot in a profile and never switch it silently.
-7. Check each file's hash and verify its attestation against that release's own `repository` ID
+8. Check each file's hash and verify its attestation against that release's own `repository` ID
    and exact `workflow` ref; an index from before the field has none on a row, and the project's
    repository ID stands in. On install the launcher does this for the `.smod`. Remember
    the registered repository and workflow path per project; use the approved ref for each release.
    Verifying the catalogue is not a substitute for verifying the package.
-8. Verify each icon and screenshot against the SHA-256 in its filename before displaying it.
+9. Verify each icon and screenshot against the SHA-256 in its filename before displaying it.
 
 ## Local checks and example
 

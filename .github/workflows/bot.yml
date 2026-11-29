@@ -125,6 +125,7 @@ jobs:
           python3 -B .github/registry-v2/test_publish.py
           python3 -B .github/registry-v2/test_fit_store.py
           python3 -B .github/registry-v2/test_game_releases.py
+          python3 -B .github/registry-v2/test_downloads.py
       - name: Dry watch of an empty registry (no network)
         working-directory: .
         run: |
