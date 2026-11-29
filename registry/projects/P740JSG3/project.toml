@@ -1,0 +1,9 @@
+id = "P740JSG3"
+slug = "sunnylyrics"
+mod = "sunnylyrics"
+kind = "native-mod"
+owners = ["Joeypc6"]
+repository = 1476258012
+path = "."
+workflow = "sunrise-org/sunrise-mods/.github/workflows/release.yml"
+registered = "2026-11-29"

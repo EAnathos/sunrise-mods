@@ -1,0 +1,46 @@
+name = "Sunny Lyrics"
+summary = "Early Access: the synced lyrics of the song you're listening to, on your HUD and in the world."
+description = """
+**Early Access.** Sunny Lyrics shows the synced lyrics of the song you're listening to, line by line, on your HUD and floating in the world around you, for [Sunrise](https://playsunrise.net) (Minecraft Java 26.3).
+
+What it does:
+
+- Finds the song through your system's media controls (Windows; Linux with `playerctl`): Spotify, browsers and other players. On macOS there is no song detection yet.
+- Looks the lyrics up on [LRCLIB](https://lrclib.net) while you play, or uses your own `.lrc` files in `config/sunnylyrics/lyrics/`. It ships no lyrics and keeps found ones in memory only. Only the song's title, artist, album and length are sent, to LRCLIB, and you can turn that off.
+- Karaoke styles, the Card and Compact layouts, a now-playing card with the album cover, and the Scene style with lyrics floating in the world.
+- Every language LRCLIB has, including Arabic, Persian and Urdu (joined letters, right to left), Hindi and the other Indic scripts, Thai, Chinese, Japanese, Korean, Russian, Turkish and Vietnamese.
+- Listening parties over LAN or a server: members get the host's song and lyrics in sync; co-hosts and host handover.
+- Mutes the game's own music while a song plays. Lyrics panel on `;`, settings in Options > Mods, a W guide page in 8 languages.
+
+Performance: by default the lyrics show on the HUD in the Classic style, the lightest setup. Lyrics cost nothing when hidden (about 0.004 ms a frame). While they show, the game lays out every letter again each frame, so long lines cost more: about 0.05 to 0.1 ms a frame on the HUD, and up to 0.3 ms more with lyrics in the world, more for Arabic. The fix needs a Sunrise feature to keep laid-out text between frames ([sunrise#7264](https://github.com/sunrise-org/sunrise/issues/7264)); until then, in a big modpack keep Classic on the HUD.
+
+Still to test (why it's Early Access): the Spotify party player (a member's own Spotify following the host, with their own Spotify app id), Kopuz, and Linux.
+
+An original mod by Joeypc6, designed clean-room from a one-line public description. Cat art by xmilon (Sunrise team), used with permission.
+"""
+authors = [
+    "Joeypc6",
+    "xmilon (cat art)",
+]
+license = "LicenseRef-PolyForm-Shield-1.0.0-Sunrise"
+icon = "icon.png"
+categories = [
+    "social",
+    "utility",
+]
+
+[[screenshots]]
+path = "1-arabic.jpg"
+caption = "Arabic lyrics on the HUD with the karaoke fill, and the same line floating in the world."
+
+[[screenshots]]
+path = "2-japanese.jpg"
+caption = "Japanese lyrics: the HUD and the world text."
+
+[[screenshots]]
+path = "3-turkish.jpg"
+caption = "Turkish lyrics in a karaoke style."
+
+[[screenshots]]
+path = "4-panel.jpg"
+caption = "The Lyrics panel: now playing, controls, sync and the source."
