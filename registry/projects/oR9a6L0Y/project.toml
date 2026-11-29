@@ -1,0 +1,9 @@
+id = "oR9a6L0Y"
+slug = "apothic_spawners"
+mod = "apothic_spawners"
+kind = "native-mod"
+owners = ["Joeypc6"]
+repository = 1476404425
+path = "."
+workflow = "sunrise-org/sunrise-mods/.github/workflows/release.yml"
+registered = "2026-11-29"
