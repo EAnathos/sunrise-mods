@@ -23,7 +23,7 @@ use std::{
 use time::{OffsetDateTime, format_description::well_known::Rfc3339};
 
 const USAGE: &str = "usage: registry-bot check <checkout>
-       registry-bot index <checkout> --serial <n> --out <dir> [--generated-fit]
+       registry-bot index <checkout> --serial <n> --out <dir> [--generated-fit] [--downloads <file>]
        registry-bot watch <checkout> <registry-owner/repo> <out>
        registry-bot collection-author <base checkout> <head checkout> <PR author login>
        registry-bot stay-listed <base checkout> <head checkout>
@@ -97,12 +97,22 @@ fn main() -> ExitCode {
                 eprintln!("--serial expects a nonnegative integer");
                 return ExitCode::from(2);
             };
-            let generated_fit = match tail {
-                [] => false,
-                [flag] if flag == "--generated-fit" => true,
+            let (generated_fit, downloads) = match tail {
+                [] => (false, None),
+                [flag] if flag == "--generated-fit" => (true, None),
+                [flag, file] if flag == "--downloads" => (false, Some(Path::new(file))),
+                [fit, flag, file] if fit == "--generated-fit" && flag == "--downloads" => {
+                    (true, Some(Path::new(file)))
+                }
                 _ => return usage(),
             };
-            write_index(Path::new(checkout), serial, Path::new(out), generated_fit)
+            write_index(
+                Path::new(checkout),
+                serial,
+                Path::new(out),
+                generated_fit,
+                downloads,
+            )
         }
         [command, out_flag, out] if command == "builds" && out_flag == "--out" => {
             builds::discover(Path::new(out))
@@ -164,7 +174,17 @@ fn write_index(
     serial: u64,
     out: &Path,
     generated_fit: bool,
+    downloads: Option<&Path>,
 ) -> Result<(), String> {
+    // Counts are a nicety: a file that can't be read leaves them out, never the publish.
+    let downloads = match downloads.map(index::Downloads::read) {
+        Some(Ok(counts)) => counts,
+        Some(Err(error)) => {
+            eprintln!("download counts left out: {}", escape(&error));
+            index::Downloads::default()
+        }
+        None => index::Downloads::default(),
+    };
     let load = if generated_fit {
         registry::load_generated
     } else {
@@ -174,7 +194,7 @@ fn write_index(
     let generated = OffsetDateTime::now_utc()
         .format(&Rfc3339)
         .map_err(|e| e.to_string())?;
-    index::write(&registry, checkout, serial, &generated, out)
+    index::write(&registry, checkout, serial, &generated, &downloads, out)
         .map_err(|e| format!("{}: {e}", out.join("index.json").display()))
 }
 

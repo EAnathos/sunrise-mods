@@ -32,6 +32,8 @@ jobs:
       - uses: ./.github/actions/registry-tool
       - name: Generate and validate the v2 catalogue
         id: prepare
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
           bot=target/release/registry-bot
@@ -44,7 +46,14 @@ jobs:
           # Nothing is judged or downloaded here: the index is assembled from main and the
           # verdicts the fit job has stored. A cell it has not judged yet is left out.
           python3 -I .github/registry-v2/fit_store.py read
-          "$bot" index . --serial "$serial" --out v2-stage --generated-fit
+          # Download counts are a nicety: when GitHub can't be asked, the index leaves them out.
+          counts=()
+          if python3 -I .github/registry-v2/downloads.py . "$RUNNER_TEMP/downloads.json"; then
+            counts=(--downloads "$RUNNER_TEMP/downloads.json")
+          else
+            echo '::warning::Could not read download counts; this index leaves them out.'
+          fi
+          "$bot" index . --serial "$serial" --out v2-stage --generated-fit "${counts[@]}"
           tar -C v2-stage -cf "$RUNNER_TEMP/v2-pages.tar" pages
           echo "sha256=$(sha256sum < v2-stage/index.json | cut -d' ' -f1)" >> "$GITHUB_OUTPUT"
           echo "unsigned=unsigned-v2-index-$GITHUB_RUN_ATTEMPT" >> "$GITHUB_OUTPUT"
