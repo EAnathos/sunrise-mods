@@ -1,0 +1,20 @@
+version = "0.1.1"
+kind = "native-mod"
+tag = "v0.1.1"
+published = "2026-11-30T12:24:32Z"
+sunrise = "nightly-2026-11-20-9425651"
+workflow = "sunrise-org/sunrise-mods/.github/workflows/release.yml@refs/tags/release-v1"
+repository = 1473714972
+dependencies = []
+
+[file]
+url = "https://github.com/EAnathos/sunrise-zoom/releases/download/v0.1.1/sunrise_zoom-0.1.1.smod"
+size = 23433
+sha256 = "3585f293136341f0ee0678f6cbaf9aaf9b4403fac907e43da38c5666e109d7a4"
+attestation = "https://github.com/EAnathos/sunrise-zoom/releases/download/v0.1.1/sunrise_zoom-0.1.1.smod.sigstore.json"
+
+[page]
+url = "https://github.com/EAnathos/sunrise-zoom/releases/download/v0.1.1/sunrise_zoom-0.1.1.page.tar"
+size = 154624
+sha256 = "964f117cb354d1541c742cb326f7059687d5bd70c25ba6dd82beea34c8a1b74c"
+attestation = "https://github.com/EAnathos/sunrise-zoom/releases/download/v0.1.1/sunrise_zoom-0.1.1.page.tar.sigstore.json"
