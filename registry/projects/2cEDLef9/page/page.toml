@@ -1,13 +1,15 @@
 name = "Sunrise Creative Editor"
-summary = "Creative world editing, reusable schematics, and primitive shapes from the Orb of Creation."
+summary = "Edit worlds, reuse schematics, and build shapes in Creative with the Orb of Creation, a handheld selection and editing tool."
 description = """
 A new single-player Creative world starts with the Orb of Creation. Run `/sce remote` in an existing Creative world to get it. Right-click the Orb to open the editor. Left-click and Shift-left-click select corners. Shift-right-click clears the selection. Aim at a face or corner and press R to resize.
 
 Fill a selection with a block or gradient, save or import Sponge and Litematica schematics, or build one of eight primitive shapes. Turn a shape into a reusable wand. Preview placements and rotate them around any axis before committing. An Air fill shows a pulsing perimeter through terrain when the shape overlaps blocks to erase.
 
+New in 1.1.1, Cut and Move work with Undo, Stack repeats the selection in a chosen direction, and clipboard wands place saved copies of your builds. Filter replacements by block state or exposed faces and set relative weights for block mixes. Use the Orb panel, editable hotkeys, or `/sce` commands. Hold G with the Orb to choose Cut, Copy, Stack, or Paste from a radial menu. Double-tap `/` to start typing an SCE command.
+
 The same package includes single-player Creative editing and an optional editing engine for an authorized multiplayer server. Customize the Orb palette, selection colors, Nightvision, and hotkeys from the editor.
 
-This release targets Sunrise Dev `dev-2026-11-26-ba1f24e` for Minecraft 26.3.
+This release targets Sunrise Nightly from November 20, 2026 (`9425651`), for Minecraft 26.3.
 """
 authors = ["Evander"]
 license = "MIT"

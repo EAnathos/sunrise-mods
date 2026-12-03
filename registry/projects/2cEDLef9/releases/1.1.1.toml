@@ -1,0 +1,20 @@
+version = "1.1.1"
+kind = "native-mod"
+tag = "sunrise_creative_editor/v1.1.1"
+published = "2026-11-29T21:31:42Z"
+sunrise = "nightly-2026-11-20-9425651"
+workflow = "sunrise-org/sunrise-mods/.github/workflows/release.yml@refs/tags/release-v1"
+repository = 1475463116
+dependencies = []
+
+[file]
+url = "https://github.com/rewenx/sunrise-creative-editor/releases/download/sunrise_creative_editor/v1.1.1/sunrise_creative_editor-1.1.1.smod"
+size = 226555
+sha256 = "8407ac95ef218c60161479af5f40db798a38efacd7d420b0df5ee87f9fe51b68"
+attestation = "https://github.com/rewenx/sunrise-creative-editor/releases/download/sunrise_creative_editor/v1.1.1/sunrise_creative_editor-1.1.1.smod.sigstore.json"
+
+[page]
+url = "https://github.com/rewenx/sunrise-creative-editor/releases/download/sunrise_creative_editor/v1.1.1/sunrise_creative_editor-1.1.1.page.tar"
+size = 3366912
+sha256 = "cb43517b1d514b1a3c1aba1a0d4eb7ec48dcc01bac77e6274f2c582c04bca2d9"
+attestation = "https://github.com/rewenx/sunrise-creative-editor/releases/download/sunrise_creative_editor/v1.1.1/sunrise_creative_editor-1.1.1.page.tar.sigstore.json"
