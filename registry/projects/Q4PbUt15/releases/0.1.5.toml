@@ -1,0 +1,24 @@
+version = "0.1.5"
+kind = "native-mod"
+tag = "sporelins/v0.1.5"
+published = "2026-12-03T09:28:38Z"
+sunrise = "nightly-2026-11-20-9425651"
+workflow = "sunrise-org/sunrise-mods/.github/workflows/release.yml@refs/tags/release-v1"
+repository = 1449407242
+
+[file]
+url = "https://github.com/EAnathos/sunrise-creatures/releases/download/sporelins/v0.1.5/sporelins-0.1.5.smod"
+size = 43091
+sha256 = "ca59cc549aac7c514c2f1d41f2877673468665ec524783b66c50e0f281090788"
+attestation = "https://github.com/EAnathos/sunrise-creatures/releases/download/sporelins/v0.1.5/sporelins-0.1.5.smod.sigstore.json"
+
+[page]
+url = "https://github.com/EAnathos/sunrise-creatures/releases/download/sporelins/v0.1.5/sporelins-0.1.5.page.tar"
+size = 119808
+sha256 = "3d07cb21e12f8e81ede53da92fadfd60fef21641105f013b5df2e77be37b0def"
+attestation = "https://github.com/EAnathos/sunrise-creatures/releases/download/sporelins/v0.1.5/sporelins-0.1.5.page.tar.sigstore.json"
+
+[[dependencies]]
+mod = "creature"
+version = "^0.4.5"
+required = true

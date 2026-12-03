@@ -3,7 +3,7 @@ summary = "Shy mushroom sprites that hide as mushrooms and plant them; befriend 
 description = """
 > **Beta.** Played and tested in single player; multiplayer and balance come later. Reports are welcome on the [issues](https://github.com/EAnathos/sunrise-creatures/issues).
 
-A mod of the [Sunrise Creatures](https://github.com/EAnathos/sunrise-creatures/blob/sporelins/v0.1.4/README.md) series: small, shy mushroom sprites of dark forests and mushroom
+A mod of the [Sunrise Creatures](https://github.com/EAnathos/sunrise-creatures/blob/sporelins/v0.1.5/README.md) series: small, shy mushroom sprites of dark forests and mushroom
 fields. **Requires** [Sunrise Creatures](https://playsunrise.net/mods/creature), the series' library.
 
 ## Finding them
@@ -21,10 +21,10 @@ In creative: the spawn egg (creative tab "Sunrise Creatures").
 ## A friend
 
 Right-click a sporelin with a mushroom of its colour: one chance in 3 it becomes your friend (hearts), otherwise it eats
-it. Your sporelin follows you, waddling, and comes to you when you are far; right-click it to tell it to stay or follow.
+it. Your sporelin follows you, waddling, and comes to you when you are far; right-click it to tell it to stay or follow. The library's **whistle** (G) also tells it to sit, wander about or follow you, one at a time or all of them.
 Fed a mushroom of its colour, it heals.
 
-- **A mushroom patch**: told to stay, it plants and tends mushrooms around where it stays (8 blocks), spreading them.
+- **A mushroom patch**: told to stay or to wander, it plants and tends mushrooms around where it stays (8 blocks), spreading them.
 - **Mushroom stew**: give it an empty bowl and it hands back a mushroom stew, once a day; asked again the same day, it
   shakes its cap.
 - **A night light**: at night the spots of its cap glow softly.
