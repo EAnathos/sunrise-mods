@@ -1,0 +1,20 @@
+version = "0.1.0"
+kind = "native-mod"
+tag = "v0.1.0"
+published = "2026-11-30T08:03:12Z"
+sunrise = "nightly-2026-11-20-9425651"
+workflow = "sunrise-org/sunrise-mods/.github/workflows/release.yml@refs/tags/release-v1"
+repository = 1477507233
+dependencies = []
+
+[file]
+url = "https://github.com/RaggedyBlueBox/sunrise-clickthrough/releases/download/v0.1.0/clickthrough-0.1.0.smod"
+size = 26992
+sha256 = "c84d2408dd67ebc2e3a0f29d7a2c0cf40a3c2f1a6cb2b8fff0774d6b3b2e5f8b"
+attestation = "https://github.com/RaggedyBlueBox/sunrise-clickthrough/releases/download/v0.1.0/clickthrough-0.1.0.smod.sigstore.json"
+
+[page]
+url = "https://github.com/RaggedyBlueBox/sunrise-clickthrough/releases/download/v0.1.0/clickthrough-0.1.0.page.tar"
+size = 463360
+sha256 = "16e042f47b44508f0cb99fed327850922d73d06671d9ae55eb7147f4f8210a3e"
+attestation = "https://github.com/RaggedyBlueBox/sunrise-clickthrough/releases/download/v0.1.0/clickthrough-0.1.0.page.tar.sigstore.json"

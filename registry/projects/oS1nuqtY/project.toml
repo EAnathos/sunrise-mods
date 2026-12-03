@@ -1,0 +1,9 @@
+id = "oS1nuqtY"
+slug = "clickthrough"
+mod = "clickthrough"
+kind = "native-mod"
+owners = ["RaggedyBlueBox"]
+repository = 1477507233
+path = "."
+workflow = "sunrise-org/sunrise-mods/.github/workflows/release.yml"
+registered = "2026-11-30"

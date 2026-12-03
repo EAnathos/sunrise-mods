@@ -1,0 +1,17 @@
+name = "ClickThrough"
+summary = "Open containers through attached signs and banners."
+description = """
+ClickThrough lets you open supported containers by using a wall sign, wall hanging sign, or wall banner attached to them. Hold your sneak key to interact with the sign or banner normally.
+
+Supports common containers including chests, barrels, shulker boxes, furnaces, hoppers, dispensers, droppers, brewing stands, and crafters. Survival and Creative players are supported. Item frames and glow item frames are supported when Sunrise exposes the acting player to the server hook; on the current Sunrise build this may leave the local single-player host with normal frame behavior. The Sunrise port has compiled successfully but has not yet been tested in-game. The port conservatively avoids opening a chest through a marker when any cat is directly above that chest; double-chest behavior has not been verified.
+
+A Sunrise port of the Horizon version by RaggedyBlueBox, based on ClickThrough by Giselbaer (Guntram Blohm).
+"""
+authors = ["RaggedyBlueBox"]
+license = "MIT"
+icon = "icon.png"
+categories = ["utility"]
+
+[[screenshots]]
+path = "storage.png"
+caption = "A storage room with item frames. Frame support depends on server player context."
