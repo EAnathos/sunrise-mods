@@ -3,7 +3,7 @@ summary = "Shy glowing fairies you befriend with glow berries: they circle your 
 description = """
 > **Beta.** Played and tested in single player; multiplayer and balance come later. Reports are welcome on the [issues](https://github.com/EAnathos/sunrise-creatures/issues).
 
-A mod of the [Sunrise Creatures](https://github.com/EAnathos/sunrise-creatures/blob/fairies/v0.1.5/README.md) series: tiny shy fairies of the flowery woods and meadows, glowing a
+A mod of the [Sunrise Creatures](https://github.com/EAnathos/sunrise-creatures/blob/fairies/v0.1.6/README.md) series: tiny shy fairies of the flowery woods and meadows, glowing a
 soft violet. **Requires** [Sunrise Creatures](https://playsunrise.net/mods/creature), the series' library.
 
 ## Finding them
@@ -25,7 +25,7 @@ Your fairy circles your head in sparkles and:
 - softly lights up the night around you;
 - comes back to you if you get far away, and never wanders off.
 
-Right-click it to make it **stay** where it is, again to have it **follow** you. Your blows can't hurt it.
+Right-click it to make it **stay** where it is, again to have it **follow** you. The library's **whistle** (G) also tells it to sit, wander about or follow you, one at a time or all of them. Your blows can't hurt it.
 
 ## Fairy dust
 
