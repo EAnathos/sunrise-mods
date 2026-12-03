@@ -3,7 +3,7 @@ summary = "A tropical bird of the jungle canopy with an oversized colourful bill
 description = """
 > **Beta.** Played and tested in single player; multiplayer and balance come later. Reports are welcome on the [issues](https://github.com/EAnathos/sunrise-creatures/issues).
 
-A mod of the [Sunrise Creatures](https://github.com/EAnathos/sunrise-creatures/blob/toucan/v0.1.0/README.md) series: a tropical bird of the jungle canopy with a dark body and an
+A mod of the [Sunrise Creatures](https://github.com/EAnathos/sunrise-creatures/blob/toucan/v0.1.1/README.md) series: a tropical bird of the jungle canopy with a dark body and an
 oversized colourful bill, hopping on the leaves and flitting between the trees. Tame one with melon slices.
 **Requires** [Sunrise Creatures](https://playsunrise.net/mods/creature), the series' library.
 
@@ -19,7 +19,7 @@ away from a player who comes within a few blocks (sneak to get closer) and from 
 
 Throw a melon slice near a wild toucan. It flies down to it and eats it; each slice has a one in four chance to tame it
 for you (hearts, or smoke when it didn't). Tamed, it flies after you and never despawns. Right-click it empty-handed and
-it sits where it is, still, until you right-click it again to have it follow you.
+it sits where it is, still, until you right-click it again to have it follow you. The library's **whistle** (G) also tells it to sit, wander about or follow you, one at a time or all of them.
 
 ## What it leaves
 
