@@ -1,0 +1,20 @@
+version = "0.1.1"
+kind = "native-mod"
+tag = "v0.1.1"
+published = "2026-11-30T14:36:52Z"
+sunrise = "dev-2026-11-26-ba1f24e"
+workflow = "sunrise-org/sunrise-mods/.github/workflows/release.yml@refs/tags/release-v1"
+repository = 1477076384
+dependencies = []
+
+[file]
+url = "https://github.com/darkliro/ironchest-sunrise/releases/download/v0.1.1/ironchest-0.1.1.smod"
+size = 123392
+sha256 = "9d3db0196adc49c7c9bb0f709daddf7bf837d2eedfaa6eb32c69bb91f38cceb8"
+attestation = "https://github.com/darkliro/ironchest-sunrise/releases/download/v0.1.1/ironchest-0.1.1.smod.sigstore.json"
+
+[page]
+url = "https://github.com/darkliro/ironchest-sunrise/releases/download/v0.1.1/ironchest-0.1.1.page.tar"
+size = 65024
+sha256 = "c49d5376b98453a46c08dc167414ad818b17934a383dad2bedb5d0f807212a65"
+attestation = "https://github.com/darkliro/ironchest-sunrise/releases/download/v0.1.1/ironchest-0.1.1.page.tar.sigstore.json"

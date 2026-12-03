@@ -1,0 +1,9 @@
+id = "L0tMXPaW"
+slug = "ironchest"
+mod = "ironchest"
+kind = "native-mod"
+owners = ["darkliro"]
+repository = 1477076384
+path = "."
+workflow = "sunrise-org/sunrise-mods/.github/workflows/release.yml"
+registered = "2026-11-30"

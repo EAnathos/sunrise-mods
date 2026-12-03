@@ -1,0 +1,39 @@
+name = "ironchest"
+summary = "Eight data-driven IronChest tiers for Sunrise, with nine in-place upgrades."
+description = """
+Copper through Obsidian chests, the one-slot DirtChest 9000, nine in-place upgrades,
+crystal top-item display, compact 12x9 menus and generated recipes, loot and textures.
+
+- **8 tiers:** Copper (45), Iron (54), Silver (72), Gold (81), Diamond (108), Crystal (108),
+  Obsidian (108, explosion-proof) and DirtChest 9000 (1 slot, dirt only).
+- **9 upgrades:** wood to copper/iron, copper to iron/silver, iron/silver to gold, gold to diamond,
+  diamond to crystal/obsidian. A vanilla single chest can be upgraded in place too; double chests
+  are refused safely. Contents, custom name and facing survive, atomically.
+- **DirtChest filter:** enforced by both the menu slot rules and the block entity insert path.
+- **Crystal display:** the top eight items float above an open crystal chest, synced and debounced.
+- **One renderer:** a BlockEntity-owned 3D body, lid and latch with a rear hinge and an opening
+  animation; world block models are particle-only, so nothing is drawn twice.
+- **Generated assets:** every texture, model, recipe and menu comes from `tools/gen_assets.py`;
+  no upstream or Mojang PNG is copied. See `CREDITS.md` for the licence audit.
+
+Tested on Minecraft 26.3 with the Sunrise Dev build `dev-2026-11-26-ba1f24e`.
+Licence: GPL-3.0-or-later.
+"""
+authors = [
+    "cpw",
+    "GTNewHorizons",
+    "Sunrise port contributors",
+]
+license = "GPL-3.0-or-later"
+homepage = "https://github.com/darkliro/ironchest-sunrise"
+issues = "https://github.com/darkliro/ironchest-sunrise/issues"
+icon = "icon.png"
+categories = [
+    "storage",
+    "management",
+    "game-mechanics",
+]
+
+[[screenshots]]
+path = "overview.png"
+caption = "The eight tiers, rendered from the mod's own procedural textures."
