@@ -1,0 +1,20 @@
+version = "0.1.1"
+kind = "native-mod"
+tag = "v0.1.1"
+published = "2026-11-30T14:45:25Z"
+sunrise = "nightly-2026-11-20-9425651"
+workflow = "sunrise-org/sunrise-mods/.github/workflows/release.yml@refs/tags/release-v1"
+repository = 1477743765
+dependencies = []
+
+[file]
+url = "https://github.com/EAnathos/holo-damage-indicator-sunrise/releases/download/v0.1.1/holo_damage_indicator_sunrise-0.1.1.smod"
+size = 174410
+sha256 = "e69ed21a7583c820891ff15382107af6c2ed0d99b420be00fbf5a1f29b825a0b"
+attestation = "https://github.com/EAnathos/holo-damage-indicator-sunrise/releases/download/v0.1.1/holo_damage_indicator_sunrise-0.1.1.smod.sigstore.json"
+
+[page]
+url = "https://github.com/EAnathos/holo-damage-indicator-sunrise/releases/download/v0.1.1/holo_damage_indicator_sunrise-0.1.1.page.tar"
+size = 763904
+sha256 = "a633db56bc0100fe10666364c125c110ee12cccadd0b3c3de2be39f043b48fcb"
+attestation = "https://github.com/EAnathos/holo-damage-indicator-sunrise/releases/download/v0.1.1/holo_damage_indicator_sunrise-0.1.1.page.tar.sigstore.json"

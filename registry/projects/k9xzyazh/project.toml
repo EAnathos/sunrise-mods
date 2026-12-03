@@ -1,0 +1,9 @@
+id = "k9xzyazh"
+slug = "holo_damage_indicator_sunrise"
+mod = "holo_damage_indicator_sunrise"
+kind = "native-mod"
+owners = ["EAnathos"]
+repository = 1477743765
+path = "."
+workflow = "sunrise-org/sunrise-mods/.github/workflows/release.yml"
+registered = "2026-11-30"

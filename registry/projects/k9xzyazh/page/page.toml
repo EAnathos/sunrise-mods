@@ -1,0 +1,14 @@
+name = "Holo Damage Indicator"
+summary = "Animated, customizable damage and healing indicators above entities."
+description = "Holo Damage Indicator adds animated damage and healing numbers above entities, with configurable text formatting, color codes, damage-source filtering, and several animation presets. The client install works on its own; installing the same mod on the server also shows damage on creatures and other players, as in the original."
+authors = [
+    "tricube3",
+    "EAnathos",
+]
+license = "PolyForm-Noncommercial-1.0.0"
+icon = "icon.png"
+categories = ["utility"]
+
+[[screenshots]]
+path = "gallery/damage-indicator.png"
+caption = "Damage and healing indicators shown in game"
