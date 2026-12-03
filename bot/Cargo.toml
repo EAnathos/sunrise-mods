@@ -11,11 +11,11 @@ percent-encoding = "2.3"
 semver = { version = "1", features = ["serde"] }
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
-sunrise-dependency-rule = { git = "https://github.com/sunrise-org/sunrise.git", rev = "ba1f24e4ad41246b558230aa665539dc768b1287" }
-sunrise-jar-fetch = { git = "https://github.com/sunrise-org/sunrise.git", rev = "ba1f24e4ad41246b558230aa665539dc768b1287" }
-sunrise-mod-package = { git = "https://github.com/sunrise-org/sunrise.git", rev = "ba1f24e4ad41246b558230aa665539dc768b1287", default-features = false, features = ["index", "prebuilt", "references"] }
-sunrise-mod-surface = { git = "https://github.com/sunrise-org/sunrise.git", rev = "ba1f24e4ad41246b558230aa665539dc768b1287" }
-sunrise-release-sign = { git = "https://github.com/sunrise-org/sunrise.git", rev = "ba1f24e4ad41246b558230aa665539dc768b1287" }
+sunrise-dependency-rule = { git = "https://github.com/sunrise-org/sunrise.git", rev = "814d486a73389a36d02a4e5b1e04e43edd13a439" }
+sunrise-jar-fetch = { git = "https://github.com/sunrise-org/sunrise.git", rev = "814d486a73389a36d02a4e5b1e04e43edd13a439" }
+sunrise-mod-package = { git = "https://github.com/sunrise-org/sunrise.git", rev = "814d486a73389a36d02a4e5b1e04e43edd13a439", default-features = false, features = ["index", "prebuilt", "references"] }
+sunrise-mod-surface = { git = "https://github.com/sunrise-org/sunrise.git", rev = "814d486a73389a36d02a4e5b1e04e43edd13a439" }
+sunrise-release-sign = { git = "https://github.com/sunrise-org/sunrise.git", rev = "814d486a73389a36d02a4e5b1e04e43edd13a439" }
 tar = { version = "0.4", default-features = false }
 tempfile = "3"
 time = { version = "0.3", features = ["formatting", "macros", "parsing"] }
