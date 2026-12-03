@@ -1,0 +1,24 @@
+version = "0.1.4"
+kind = "native-mod"
+tag = "seagulls/v0.1.4"
+published = "2026-12-03T09:28:26Z"
+sunrise = "nightly-2026-11-20-9425651"
+workflow = "sunrise-org/sunrise-mods/.github/workflows/release.yml@refs/tags/release-v1"
+repository = 1449407242
+
+[file]
+url = "https://github.com/EAnathos/sunrise-creatures/releases/download/seagulls/v0.1.4/seagulls-0.1.4.smod"
+size = 243741
+sha256 = "df2c37a7ac5cd30921d56f04a45c376d946047026e533097cab26a2e20c9b7ae"
+attestation = "https://github.com/EAnathos/sunrise-creatures/releases/download/seagulls/v0.1.4/seagulls-0.1.4.smod.sigstore.json"
+
+[page]
+url = "https://github.com/EAnathos/sunrise-creatures/releases/download/seagulls/v0.1.4/seagulls-0.1.4.page.tar"
+size = 90112
+sha256 = "cbe37881f65dde2254554183fb087a0068a7188fdfbf2d12aa47da455bc03906"
+attestation = "https://github.com/EAnathos/sunrise-creatures/releases/download/seagulls/v0.1.4/seagulls-0.1.4.page.tar.sigstore.json"
+
+[[dependencies]]
+mod = "creature"
+version = "^0.4.5"
+required = true
