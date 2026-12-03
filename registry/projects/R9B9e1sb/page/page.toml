@@ -1,0 +1,15 @@
+name = "Gamma Utils"
+summary = "Raise gamma beyond the vanilla brightness limit and tune it with keybinds."
+description = "Gamma Utils brings the configurable fullbright idea to Sunrise. Set the gamma level from 0 to 500% (500% reaches 7.5x vanilla brightness), toggle it with G, and step it with rebindable keys. G keeps your chosen level when you turn it back on, holding a step key repeats faster, and a setting hides chat feedback. This independent Sunrise port is client-only and is built from public behavior rather than copied Java code."
+authors = ["EAnathos"]
+license = "PolyForm-Noncommercial-1.0.0"
+icon = "icon.png"
+categories = ["utility"]
+
+[[screenshots]]
+path = "gallery/cave-500.png"
+caption = "A dark cave at 500% gamma: terrain, mobs and ores are visible without torches."
+
+[[screenshots]]
+path = "gallery/cave-off.png"
+caption = "The same cave with Gamma Utils disabled: only the vanilla brightness applies."

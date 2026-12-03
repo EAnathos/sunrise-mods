@@ -1,0 +1,20 @@
+version = "0.1.0"
+kind = "native-mod"
+tag = "v0.1.0"
+published = "2026-12-03T08:19:29Z"
+sunrise = "nightly-2026-11-20-9425651"
+workflow = "sunrise-org/sunrise-mods/.github/workflows/release.yml@refs/tags/release-v1"
+repository = 1477995310
+dependencies = []
+
+[file]
+url = "https://github.com/EAnathos/gamma-utils-sunrise/releases/download/v0.1.0/gamma_utils_sunrise-0.1.0.smod"
+size = 17674
+sha256 = "9d914425a9f1322b12a9d664c574547bcf8c423352475eea9b96aa5291fe73b2"
+attestation = "https://github.com/EAnathos/gamma-utils-sunrise/releases/download/v0.1.0/gamma_utils_sunrise-0.1.0.smod.sigstore.json"
+
+[page]
+url = "https://github.com/EAnathos/gamma-utils-sunrise/releases/download/v0.1.0/gamma_utils_sunrise-0.1.0.page.tar"
+size = 1393664
+sha256 = "e3f8c865ed285aaafa0cba039b3ee140c82e53a03b680d1d8601268a84d02cb8"
+attestation = "https://github.com/EAnathos/gamma-utils-sunrise/releases/download/v0.1.0/gamma_utils_sunrise-0.1.0.page.tar.sigstore.json"

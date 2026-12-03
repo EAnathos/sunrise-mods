@@ -1,0 +1,9 @@
+id = "R9B9e1sb"
+slug = "gamma_utils_sunrise"
+mod = "gamma_utils_sunrise"
+kind = "native-mod"
+owners = ["EAnathos"]
+repository = 1477995310
+path = "."
+workflow = "sunrise-org/sunrise-mods/.github/workflows/release.yml"
+registered = "2026-12-03"
