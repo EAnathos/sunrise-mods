@@ -1,0 +1,9 @@
+id = "kVa46eKf"
+slug = "fast_totem"
+mod = "fast_totem"
+kind = "native-mod"
+owners = ["brysmax"]
+repository = 1477071237
+path = "."
+workflow = "sunrise-org/sunrise-mods/.github/workflows/release.yml"
+registered = "2026-11-30"

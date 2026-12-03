@@ -1,0 +1,20 @@
+version = "1.0.0"
+kind = "native-mod"
+tag = "v1.0.0"
+published = "2026-11-30T18:00:19Z"
+sunrise = "nightly-2026-11-20-9425651"
+workflow = "sunrise-org/sunrise-mods/.github/workflows/release.yml@refs/tags/release-v1"
+repository = 1477071237
+dependencies = []
+
+[file]
+url = "https://github.com/brysmax/sunrise-fast-totem/releases/download/v1.0.0/fast_totem-1.0.0.smod"
+size = 234043
+sha256 = "f871856b606b37cea6299693b75f375bf7d00ad1829e4e139d3947ccdd544e3c"
+attestation = "https://github.com/brysmax/sunrise-fast-totem/releases/download/v1.0.0/fast_totem-1.0.0.smod.sigstore.json"
+
+[page]
+url = "https://github.com/brysmax/sunrise-fast-totem/releases/download/v1.0.0/fast_totem-1.0.0.page.tar"
+size = 496640
+sha256 = "dc658d7f42792580121c97314e6df4c5f68da657bd18c4278e0d61a2700af749"
+attestation = "https://github.com/brysmax/sunrise-fast-totem/releases/download/v1.0.0/fast_totem-1.0.0.page.tar.sigstore.json"

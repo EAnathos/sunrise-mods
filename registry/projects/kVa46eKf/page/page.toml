@@ -1,0 +1,13 @@
+name = "fast totem"
+summary = "Shift-click a Totem of Undying to move it straight into your offhand."
+description = """
+Fast Totem makes it quick to keep a Totem of Undying ready in your offhand. Normally a shift+click moves an item into the nearest matching slot, so a totem can't be sent to the offhand that way. This mod intercepts shift+click on a totem in your inventory, cancels the normal quick-move, and swaps the totem into the offhand slot instead. Use it when you want a totem ready for the next fatal hit without dragging it there by hand every time.
+"""
+authors = []
+license = "GPL-3.0-only"
+icon = "icon.png"
+categories = ["utility"]
+
+[[screenshots]]
+path = "fast-totem.png"
+caption = "Shift+click moves the totem to the offhand"
