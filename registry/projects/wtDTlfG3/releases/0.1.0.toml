@@ -1,0 +1,24 @@
+version = "0.1.0"
+kind = "native-mod"
+tag = "blackbirds/v0.1.0"
+published = "2026-12-03T09:28:05Z"
+sunrise = "nightly-2026-11-20-9425651"
+workflow = "sunrise-org/sunrise-mods/.github/workflows/release.yml@refs/tags/release-v1"
+repository = 1449407242
+
+[file]
+url = "https://github.com/EAnathos/sunrise-creatures/releases/download/blackbirds/v0.1.0/blackbirds-0.1.0.smod"
+size = 50140
+sha256 = "22dac17c05be497cd447a9c5b312a8153110a9a7acf49930b9609d7b8f5cf0cb"
+attestation = "https://github.com/EAnathos/sunrise-creatures/releases/download/blackbirds/v0.1.0/blackbirds-0.1.0.smod.sigstore.json"
+
+[page]
+url = "https://github.com/EAnathos/sunrise-creatures/releases/download/blackbirds/v0.1.0/blackbirds-0.1.0.page.tar"
+size = 240640
+sha256 = "ae0cc05a2cd66aa52406cf77951ff2881561ba00fcfe9ce5552c45ee605790a7"
+attestation = "https://github.com/EAnathos/sunrise-creatures/releases/download/blackbirds/v0.1.0/blackbirds-0.1.0.page.tar.sigstore.json"
+
+[[dependencies]]
+mod = "creature"
+version = "^0.4.5"
+required = true
