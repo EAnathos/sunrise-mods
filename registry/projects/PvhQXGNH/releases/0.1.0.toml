@@ -1,0 +1,24 @@
+version = "0.1.0"
+kind = "native-mod"
+tag = "auk/v0.1.0"
+published = "2026-12-03T09:27:35Z"
+sunrise = "nightly-2026-11-20-9425651"
+workflow = "sunrise-org/sunrise-mods/.github/workflows/release.yml@refs/tags/release-v1"
+repository = 1449407242
+
+[file]
+url = "https://github.com/EAnathos/sunrise-creatures/releases/download/auk/v0.1.0/auk-0.1.0.smod"
+size = 51066
+sha256 = "92e6c00ca2e86c8f84ceb6c2006f1215349d2fe4d21ce2eb59741b375718955a"
+attestation = "https://github.com/EAnathos/sunrise-creatures/releases/download/auk/v0.1.0/auk-0.1.0.smod.sigstore.json"
+
+[page]
+url = "https://github.com/EAnathos/sunrise-creatures/releases/download/auk/v0.1.0/auk-0.1.0.page.tar"
+size = 323072
+sha256 = "7bc2f421c9a8d95aa3896de7efce51549f1d6e3536feca6db453c8bce2c3f00d"
+attestation = "https://github.com/EAnathos/sunrise-creatures/releases/download/auk/v0.1.0/auk-0.1.0.page.tar.sigstore.json"
+
+[[dependencies]]
+mod = "creature"
+version = "^0.4.5"
+required = true
