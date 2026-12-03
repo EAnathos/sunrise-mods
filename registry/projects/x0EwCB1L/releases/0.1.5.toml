@@ -1,0 +1,24 @@
+version = "0.1.5"
+kind = "native-mod"
+tag = "dung_beetles/v0.1.5"
+published = "2026-12-03T09:28:34Z"
+sunrise = "nightly-2026-11-20-9425651"
+workflow = "sunrise-org/sunrise-mods/.github/workflows/release.yml@refs/tags/release-v1"
+repository = 1449407242
+
+[file]
+url = "https://github.com/EAnathos/sunrise-creatures/releases/download/dung_beetles/v0.1.5/dung_beetles-0.1.5.smod"
+size = 66907
+sha256 = "30d2226f7f4ba3954ffcafa1dfbbacf609f523bd2e7e592545560fe0689fb8b0"
+attestation = "https://github.com/EAnathos/sunrise-creatures/releases/download/dung_beetles/v0.1.5/dung_beetles-0.1.5.smod.sigstore.json"
+
+[page]
+url = "https://github.com/EAnathos/sunrise-creatures/releases/download/dung_beetles/v0.1.5/dung_beetles-0.1.5.page.tar"
+size = 134656
+sha256 = "07ec51f0e03966f26b465d477ac850bb883c8315871dd057c917a44909072717"
+attestation = "https://github.com/EAnathos/sunrise-creatures/releases/download/dung_beetles/v0.1.5/dung_beetles-0.1.5.page.tar.sigstore.json"
+
+[[dependencies]]
+mod = "creature"
+version = "^0.4.0"
+required = true
